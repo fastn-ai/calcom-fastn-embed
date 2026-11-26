@@ -1,0 +1,26 @@
+{"type":"object","description":"Cal.com webhook body (version 2021-10-20) as Cal.com sends it","properties":{
+"triggerEvent":{"type":"string","description":"Cal.com event name: BOOKING_CREATED, BOOKING_RESCHEDULED or BOOKING_CANCELLED"},
+"createdAt":{"type":"string","description":"When Cal.com emitted the event (ISO 8601)"},
+"payload":{"type":"object","description":"The booking","properties":{
+ "uid":{"type":"string","description":"Cal.com booking uid"},
+ "bookingId":{"type":"integer","description":"Cal.com numeric booking id"},
+ "rescheduleUid":{"type":"string","description":"On BOOKING_RESCHEDULED: uid of the original booking"},
+ "title":{"type":"string","description":"Booking title"},
+ "type":{"type":"string","description":"Event type slug"},
+ "eventTitle":{"type":"string","description":"Event type title"},
+ "startTime":{"type":"string","description":"Start time (ISO 8601)"},
+ "endTime":{"type":"string","description":"End time (ISO 8601)"},
+ "status":{"type":"string","description":"Booking status, e.g. ACCEPTED"},
+ "location":{"type":"string","description":"Meeting location or app"},
+ "organizer":{"type":"object","description":"The Cal.com user who owns the booking (the fastn customer)","properties":{
+   "id":{"type":"integer","description":"Cal.com user id; resolves the fastn customer"},
+   "name":{"type":"string","description":"Organizer name"},
+   "email":{"type":"string","description":"Organizer email"},
+   "username":{"type":"string","description":"Organizer Cal.com username"},
+   "timeZone":{"type":"string","description":"Organizer time zone"}}},
+ "attendees":{"type":"array","description":"People who booked","items":{"type":"object","description":"One attendee","properties":{
+   "name":{"type":"string","description":"Attendee full name"},
+   "email":{"type":"string","description":"Attendee email"},
+   "timeZone":{"type":"string","description":"Attendee time zone"}}}}},
+ "required":["uid","startTime","endTime","organizer","attendees"]}},
+"required":["triggerEvent","payload"]}

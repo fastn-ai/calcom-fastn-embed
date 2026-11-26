@@ -3301,6 +3301,7 @@ __metadata:
     "@dub/analytics": "npm:0.0.27"
     "@dub/embed-core": "npm:0.0.18"
     "@dub/embed-react": "npm:0.0.18"
+    "@fastn-ai/embed": "npm:0.8.0"
     "@formkit/auto-animate": "npm:1.0.0-beta.5"
     "@glidejs/glide": "npm:3.5.2"
     "@googleapis/admin": "npm:23.5.0"
@@ -4784,6 +4785,20 @@ __metadata:
   version: 8.4.1
   resolution: "@faker-js/faker@npm:8.4.1"
   checksum: 10/5983c2ea64f26055ad6648de748878e11ebe2fb751e3c7435ae141cdffabc2dccfe4c4f49da69a3d2add71e21b415c683ac5fba196fab0d5ed6779fbec436c80
+  languageName: node
+  linkType: hard
+
+"@fastn-ai/embed@npm:0.8.0":
+  version: 0.8.0
+  resolution: "@fastn-ai/embed@npm:0.8.0"
+  peerDependencies:
+    react: ^17 || ^18 || ^19
+  peerDependenciesMeta:
+    react:
+      optional: true
+  bin:
+    fastn-embed: dist/doctor.js
+  checksum: 10/8c4a18a9f2279196ec55eb06bf310c1d19eeb207515df151c82cf07d7476aa38f9d33e36e6fbd6f79a3eaf1e663cb18917947329abc35d8558e28f3493a5c505
   languageName: node
   linkType: hard
 

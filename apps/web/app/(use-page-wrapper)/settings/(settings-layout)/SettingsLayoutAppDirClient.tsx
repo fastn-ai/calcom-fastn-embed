@@ -62,6 +62,12 @@ const getTabs = (
           trackingMetadata: { section: "my_account", page: "conferencing" },
         },
         {
+          // fastn embed: CRM / chat / Sheets integrations hub
+          name: "integrations_hub",
+          href: "/settings/my-account/integrations-hub",
+          trackingMetadata: { section: "my_account", page: "integrations_hub" },
+        },
+        {
           name: "appearance",
           href: "/settings/my-account/appearance",
           trackingMetadata: { section: "my_account", page: "appearance" },

@@ -1,0 +1,207 @@
+{
+ "created": {
+  "input": {
+   "triggerEvent": "BOOKING_CREATED",
+   "createdAt": "2026-11-25T19:41:50.131Z",
+   "payload": {
+    "uid": "dXoemQJ18n8d1vp939jhNb",
+    "bookingId": 31,
+    "title": "30min between Pro Example and Jane Fastn",
+    "type": "30min",
+    "eventTitle": "30min",
+    "startTime": "2026-12-02T15:00:00Z",
+    "endTime": "2026-12-02T15:30:00Z",
+    "status": "ACCEPTED",
+    "location": "integrations:daily",
+    "organizer": {
+     "id": 4,
+     "name": "Pro Example",
+     "email": "pro@example.com",
+     "username": "pro",
+     "timeZone": "Europe/London"
+    },
+    "attendees": [
+     {
+      "name": "Jane Fastn",
+      "email": "jane.fastn.test@example.com",
+      "timeZone": "UTC"
+     }
+    ]
+   }
+  },
+  "headers": {
+   "x-cal-signature-256": "bc5bc1322a9f94f01da58491fd59b4e8f749fa493eba63879985be5e5f96bdfa"
+  }
+ },
+ "rescheduled": {
+  "input": {
+   "triggerEvent": "BOOKING_RESCHEDULED",
+   "createdAt": "2026-11-25T19:41:50.131Z",
+   "payload": {
+    "uid": "fixtureRescheduledUid1",
+    "bookingId": 31,
+    "title": "30min between Pro Example and Jane Fastn",
+    "type": "30min",
+    "eventTitle": "30min",
+    "startTime": "2026-12-03T16:00:00Z",
+    "endTime": "2026-12-03T16:30:00Z",
+    "status": "ACCEPTED",
+    "location": "integrations:daily",
+    "organizer": {
+     "id": 4,
+     "name": "Pro Example",
+     "email": "pro@example.com",
+     "username": "pro",
+     "timeZone": "Europe/London"
+    },
+    "attendees": [
+     {
+      "name": "Jane Fastn",
+      "email": "jane.fastn.test@example.com",
+      "timeZone": "UTC"
+     }
+    ],
+    "rescheduleUid": "dXoemQJ18n8d1vp939jhNb"
+   }
+  },
+  "headers": {
+   "x-cal-signature-256": "9dc4176440000a511d39c67468d2e28e70dfe36829e6196ad6c7d841f41d14d5"
+  }
+ },
+ "cancelled": {
+  "input": {
+   "triggerEvent": "BOOKING_CANCELLED",
+   "createdAt": "2026-11-25T19:41:50.131Z",
+   "payload": {
+    "uid": "fixtureRescheduledUid1",
+    "bookingId": 31,
+    "title": "30min between Pro Example and Jane Fastn",
+    "type": "30min",
+    "eventTitle": "30min",
+    "startTime": "2026-12-03T16:00:00Z",
+    "endTime": "2026-12-03T16:30:00Z",
+    "status": "CANCELLED",
+    "location": "integrations:daily",
+    "organizer": {
+     "id": 4,
+     "name": "Pro Example",
+     "email": "pro@example.com",
+     "username": "pro",
+     "timeZone": "Europe/London"
+    },
+    "attendees": [
+     {
+      "name": "Jane Fastn",
+      "email": "jane.fastn.test@example.com",
+      "timeZone": "UTC"
+     }
+    ]
+   }
+  },
+  "headers": {
+   "x-cal-signature-256": "e81e8e5061b0bbba83064febb8076c4e33b755ce201b4609e480acdb6de5ccf6"
+  }
+ },
+ "unsupported": {
+  "input": {
+   "triggerEvent": "MEETING_ENDED",
+   "createdAt": "2026-11-25T19:41:50.131Z",
+   "payload": {
+    "uid": "dXoemQJ18n8d1vp939jhNb",
+    "bookingId": 31,
+    "title": "30min between Pro Example and Jane Fastn",
+    "type": "30min",
+    "eventTitle": "30min",
+    "startTime": "2026-12-02T15:00:00Z",
+    "endTime": "2026-12-02T15:30:00Z",
+    "status": "ACCEPTED",
+    "location": "integrations:daily",
+    "organizer": {
+     "id": 4,
+     "name": "Pro Example",
+     "email": "pro@example.com",
+     "username": "pro",
+     "timeZone": "Europe/London"
+    },
+    "attendees": [
+     {
+      "name": "Jane Fastn",
+      "email": "jane.fastn.test@example.com",
+      "timeZone": "UTC"
+     }
+    ]
+   }
+  },
+  "headers": {
+   "x-cal-signature-256": "0d3e585b6ac519529f78f15b5852e810f5d3d4e9041c0c0297a4652de714a594"
+  }
+ },
+ "badsig": {
+  "input": {
+   "triggerEvent": "BOOKING_CREATED",
+   "createdAt": "2026-11-25T19:41:50.131Z",
+   "payload": {
+    "uid": "dXoemQJ18n8d1vp939jhNb",
+    "bookingId": 31,
+    "title": "30min between Pro Example and Jane Fastn",
+    "type": "30min",
+    "eventTitle": "30min",
+    "startTime": "2026-12-02T15:00:00Z",
+    "endTime": "2026-12-02T15:30:00Z",
+    "status": "ACCEPTED",
+    "location": "integrations:daily",
+    "organizer": {
+     "id": 4,
+     "name": "Pro Example",
+     "email": "pro@example.com",
+     "username": "pro",
+     "timeZone": "Europe/London"
+    },
+    "attendees": [
+     {
+      "name": "Jane Fastn",
+      "email": "jane.fastn.test@example.com",
+      "timeZone": "UTC"
+     }
+    ]
+   }
+  },
+  "headers": {
+   "x-cal-signature-256": "0000000000000000000000000000000000000000000000000000000000000000"
+  }
+ },
+ "second": {
+  "input": {
+   "triggerEvent": "BOOKING_CREATED",
+   "createdAt": "2026-11-25T19:41:50.131Z",
+   "payload": {
+    "uid": "fixtureSecondBookingUid",
+    "bookingId": 31,
+    "title": "30min between Pro Example and Jane Fastn",
+    "type": "30min",
+    "eventTitle": "30min",
+    "startTime": "2026-12-02T15:00:00Z",
+    "endTime": "2026-12-02T15:30:00Z",
+    "status": "ACCEPTED",
+    "location": "integrations:daily",
+    "organizer": {
+     "id": 4,
+     "name": "Pro Example",
+     "email": "pro@example.com",
+     "username": "pro",
+     "timeZone": "Europe/London"
+    },
+    "attendees": [
+     {
+      "name": "Jane Q Fastn",
+      "email": "jane.fastn.test@example.com",
+      "timeZone": "UTC"
+     }
+    ]
+   }
+  },
+  "headers": {
+   "x-cal-signature-256": "7ffcb29d22f97dbc46167db5439101d120fca1834d45f9505b7bc50b2dfb056a"
+  }
+ }
+}

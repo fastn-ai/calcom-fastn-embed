@@ -298,6 +298,31 @@ export const createWebhookSignature = (params: { secret?: string | null; body: s
     ? createHmac("sha256", params.secret).update(`${params.body}`).digest("hex")
     : "no-secret-provided";
 
+// fastn embed: receivers that re-serialize JSON (fastn stores webhook bodies as JSONB and hands
+// workflows a key-reordered copy) cannot verify a signature over the raw bytes. Also sign a
+// canonical form — keys sorted recursively, no whitespace — that any receiver can recompute.
+const canonicalJson = (value: unknown): string => {
+  if (Array.isArray(value)) return `[${value.map(canonicalJson).join(",")}]`;
+  if (value && typeof value === "object") {
+    const obj = value as Record<string, unknown>;
+    return `{${Object.keys(obj)
+      .filter((k) => obj[k] !== undefined)
+      .sort()
+      .map((k) => `${JSON.stringify(k)}:${canonicalJson(obj[k])}`)
+      .join(",")}}`;
+  }
+  return JSON.stringify(value);
+};
+
+const createCanonicalWebhookSignature = (secret: string | null, body: string, contentType: string) => {
+  if (!secret || contentType !== "application/json") return undefined;
+  try {
+    return createHmac("sha256", secret).update(canonicalJson(JSON.parse(body))).digest("hex");
+  } catch {
+    return undefined;
+  }
+};
+
 const _sendPayload = async (
   secretKey: string | null,
   webhook: WebhookForPayload,
@@ -309,11 +334,13 @@ const _sendPayload = async (
     throw new Error("Missing required elements to send webhook payload.");
   }
 
+  const canonicalSignature = createCanonicalWebhookSignature(secretKey, body, contentType);
   const response = await fetch(subscriberUrl, {
     method: "POST",
     headers: {
       "Content-Type": contentType,
       "X-Cal-Signature-256": createWebhookSignature({ secret: secretKey, body }),
+      ...(canonicalSignature ? { "X-Cal-Signature-256-Canonical": canonicalSignature } : {}),
       "X-Cal-Webhook-Version": version,
     },
     redirect: "manual",

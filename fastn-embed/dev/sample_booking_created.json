@@ -1,0 +1,122 @@
+{
+  "triggerEvent": "BOOKING_CREATED",
+  "createdAt": "2026-11-25T19:41:50.131Z",
+  "payload": {
+    "bookerUrl": "http://localhost:3000",
+    "title": "30min between Pro Example and Jane Fastn",
+    "startTime": "2026-12-02T15:00:00Z",
+    "endTime": "2026-12-02T15:30:00Z",
+    "type": "30min",
+    "organizer": {
+      "id": 4,
+      "name": "Pro Example",
+      "email": "pro@example.com",
+      "username": "pro",
+      "timeZone": "Europe/London",
+      "language": {
+        "locale": "en"
+      },
+      "timeFormat": "h:mma",
+      "utcOffset": 0
+    },
+    "attendees": [
+      {
+        "email": "jane.fastn.test@example.com",
+        "name": "Jane Fastn",
+        "firstName": "",
+        "lastName": "",
+        "timeZone": "UTC",
+        "language": {
+          "locale": "en"
+        },
+        "utcOffset": 0
+      }
+    ],
+    "additionalNotes": "",
+    "description": "",
+    "eventTypeId": 3,
+    "hideCalendarNotes": false,
+    "hideCalendarEventDetails": false,
+    "hideOrganizerEmail": false,
+    "schedulingType": null,
+    "seatsPerTimeSlot": null,
+    "seatsShowAttendees": true,
+    "seatsShowAvailabilityCount": true,
+    "customReplyToEmail": null,
+    "disableRescheduling": false,
+    "disableCancelling": false,
+    "customInputs": {},
+    "responses": {
+      "name": {
+        "label": "your_name",
+        "value": "Jane Fastn",
+        "isHidden": false
+      },
+      "email": {
+        "label": "email_address",
+        "value": "jane.fastn.test@example.com",
+        "isHidden": false
+      },
+      "attendeePhoneNumber": {
+        "label": "phone_number",
+        "isHidden": true
+      },
+      "location": {
+        "label": "location",
+        "value": {
+          "value": "integrations:daily",
+          "optionValue": ""
+        },
+        "isHidden": false
+      },
+      "title": {
+        "label": "what_is_this_meeting_about",
+        "isHidden": true
+      },
+      "notes": {
+        "label": "additional_notes",
+        "isHidden": false
+      },
+      "guests": {
+        "label": "additional_guests",
+        "isHidden": false
+      },
+      "rescheduleReason": {
+        "label": "reason_for_reschedule",
+        "isHidden": false
+      }
+    },
+    "userFieldsResponses": {},
+    "location": "integrations:daily",
+    "destinationCalendar": null,
+    "iCalUID": "dXoemQJ18n8d1vp939jhNb@Cal.diy",
+    "iCalSequence": 0,
+    "requiresConfirmation": false,
+    "oneTimePassword": null,
+    "hashedLink": null,
+    "hideBranding": false,
+    "uid": "dXoemQJ18n8d1vp939jhNb",
+    "conferenceData": {
+      "createRequest": {
+        "requestId": "2db644eb-37a5-581a-99fa-ebe6ce513834"
+      }
+    },
+    "appsStatus": [
+      {
+        "appName": "Cal Video",
+        "type": "daily_video",
+        "success": 0,
+        "failures": 1,
+        "errors": []
+      }
+    ],
+    "eventTitle": "30min",
+    "eventDescription": null,
+    "price": 0,
+    "currency": "usd",
+    "length": 30,
+    "bookingId": 31,
+    "metadata": {},
+    "status": "ACCEPTED"
+  }
+}
